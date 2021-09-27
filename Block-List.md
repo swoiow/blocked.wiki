@@ -5,6 +5,8 @@
 * https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-spy.txt
 * https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-extra.txt
 * https://github.com/StevenBlack/hosts
+  > covert hosts file to domains only
+  > `sed 's/^0\.0\.0\.0 //g' StevenBlack.hosts > domains.txt`
 
 
 > List from [ads](https://github.com/c-mueller/ads/blob/master/docs/lists.md)
