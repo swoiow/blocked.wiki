@@ -2,6 +2,7 @@
 * https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
 * https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-spy.txt
 * https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-extra.txt
+* https://github.com/StevenBlack/hosts
 
 
 > List from [ads](https://github.com/c-mueller/ads/blob/master/docs/lists.md)
