@@ -38,5 +38,5 @@
 
 ### v0.2.0
 - Add parser
-- Add etl.py to generate ruleset.dat
+- Add etl.go to generate ruleset.dat
 - Update github action
