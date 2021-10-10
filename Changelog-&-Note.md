@@ -1,6 +1,6 @@
 ## Note
 
-### 屏蔽HTTPS类型的dns请求的出现异常
+#### 屏蔽HTTPS类型的dns请求的出现异常
 > 发现淘宝不能正常使用
 日志如下
 ```
@@ -24,3 +24,19 @@
 ***
 
 ## Changelog
+
+### v1.0.0
+- Rename package adblock -> blocked
+
+### v0.2.2
+- Update Parser & more test case
+- Add more blocked query type support
+- Add init runtimeConfigs log
+
+### v0.2.1
+- Fix using the reload plugin to reload, but the config not flush
+
+### v0.2.0
+- Add parser
+- Add etl.py to generate ruleset.dat
+- Update github action
