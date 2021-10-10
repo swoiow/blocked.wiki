@@ -1,3 +1,5 @@
+## Note
+
 ### 屏蔽HTTPS类型的dns请求的出现异常
 > 发现淘宝不能正常使用
 日志如下
@@ -17,3 +19,8 @@
 [INFO] xx.xx.xx.xx HTTPS | log.mmstat.com. | REFUSED 0.000292257s 0
 [INFO] xx.xx.xx.xx HTTPS | gm.mmstat.com. | REFUSED 0.000182313s 0
 ```
+
+
+***
+
+## Changelog
