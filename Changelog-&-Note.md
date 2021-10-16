@@ -20,6 +20,9 @@
 [INFO] xx.xx.xx.xx HTTPS | gm.mmstat.com. | REFUSED 0.000182313s 0
 ```
 
+#### Github Action 不提供 mac osx 的包
+> mac会提示bin文件不被认可，需要自行编译
+
 
 ***
 
