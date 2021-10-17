@@ -28,6 +28,13 @@
 
 ## Changelog
 
+### v1.0.2
+- Disable UPX (**suggestion**)
+
+### v1.0.1
+- Optimize logic
+- Update github action
+
 ### v1.0.0
 - Rename package adblock -> blocked
 
