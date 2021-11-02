@@ -23,12 +23,21 @@
 ## Stats Rules
 
 ```
-2021/09/27 14:16:43 [INFO] bloom filter m:5065050 k:12
-2021/09/27 14:16:43 [INFO] plugin/adblock: Loaded rules:54914 from `adblock/gen/rules/anti-ad-domains.txt`.
-2021/09/27 14:16:43 [INFO] plugin/adblock: Loaded rules:89357 from `adblock/gen/rules/domains.txt`.
-2021/09/27 14:16:43 [INFO] plugin/adblock: Loaded rules:10815 from `adblock/gen/rules/reject-list.txt`.
-2021/09/27 14:16:43 [INFO] plugin/adblock: Loaded rules:573 from `adblock/gen/rules/simple_ad.txt`.
-2021/09/27 14:16:43 [INFO] plugin/adblock: Loaded rules:8 from `adblock/gen/rules/simple_tracking.txt`.
-2021/09/27 14:16:43 [INFO] plugin/adblock: Loaded rules:275 from `adblock/gen/rules/win-extra.txt`.
-2021/09/27 14:16:43 [INFO] plugin/adblock: Loaded rules:8 from `adblock/gen/rules/win-spy.txt`.
+Loaded rules (num:52974) from `https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-list.txt`.
+Loaded rules (num:6670) from `https://raw.githubusercontent.com/lhie1/Rules/master/Shadowrocket/Complete.conf`.
+Loaded rules (num:6906) from `https://adaway.org/hosts.txt`.
+Loaded rules (num:21182) from `https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt`.
+Loaded rules (num:61) from `https://raw.githubusercontent.com/ZYX2019/host-block-list/master/Custom.txt`.
+Loaded rules (num:7) from `https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-spy.txt`.
+Loaded rules (num:0) from `https://raw.githubusercontent.com/nextdns/metadata/master/privacy/native/xiaomi`.
+Loaded rules (num:6) from `https://raw.githubusercontent.com/nextdns/metadata/master/privacy/native/huawei`.
+Loaded rules (num:0) from `https://raw.githubusercontent.com/nextdns/metadata/master/privacy/native/samsung`.
+Loaded rules (num:5) from `https://raw.githubusercontent.com/nextdns/metadata/master/privacy/native/windows`.
+Loaded rules (num:0) from `https://raw.githubusercontent.com/nextdns/metadata/master/privacy/native/alexa`.
+Loaded rules (num:61189) from `https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts`.
+Loaded rules (num:402) from `https://raw.githubusercontent.com/Licolnlee/AdBlockList/master/AdListLite`.
+Loaded rules (num:31) from `https://raw.githubusercontent.com/vokins/yhosts/master/hosts`.
+Loaded rules (num:11665) from `https://raw.githubusercontent.com/NobyDa/ND-AD/master/QuantumultX/AD_Block.txt`.
+Loaded rules (num:49181) from `https://raw.githubusercontent.com/NobyDa/ND-AD/master/QuantumultX/AD_Block_Plus.txt`.
+Total load: 210279
 ```
