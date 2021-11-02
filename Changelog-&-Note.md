@@ -28,6 +28,12 @@
 
 ## Changelog
 
+### v1.1.1
+- Support wildcard Mode
+- Optimize logic
+- Remove useless code
+- Add test cases
+
 ### v1.0.2
 - Disable UPX (**suggestion**)
 
