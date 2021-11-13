@@ -35,7 +35,7 @@
 - Add test cases
 
 ### v1.0.2
-- Disable UPX (**suggestion**)
+- Disable UPX (**suggest**)
 
 ### v1.0.1
 - Optimize logic
