@@ -24,6 +24,33 @@
 > mac会提示bin文件不被认可，需要自行编译
 
 
+#### 以服务方式运行
+
+```
+[Unit]
+Description=Coredns Service
+After=network.target nss-lookup.target
+
+[Service]
+User=nobody
+WorkingDirectory=/opt/coredns
+
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_NET_BIND_SERVICE
+AmbientCapabilities=CAP_NET_ADMIN CAP_NET_BIND_SERVICE
+NoNewPrivileges=true
+ExecStart=/usr/local/bin/coredns -conf /path-of-config/plus.Corefile
+KillMode=process
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=5
+
+StandardOutput=file:/var/log/coredns.log
+StandardError=file:/var/log/coredns.log
+
+[Install]
+WantedBy=multi-user.target
+```
+
 ***
 
 ## Changelog
